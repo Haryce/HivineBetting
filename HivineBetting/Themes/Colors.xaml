@@ -1,0 +1,21 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Hivine - Черно-фиолетовая цветовая схема -->
+    <Color x:Key="PrimaryBlack">#0D0D12</Color>
+    <Color x:Key="SecondaryBlack">#141419</Color>
+    <Color x:Key="CardBlack">#1A1A22</Color>
+    <Color x:Key="AccentPurpleColor">#7C3AED</Color>
+    <Color x:Key="LightPurpleColor">#A78BFA</Color>
+    <Color x:Key="DarkPurpleColor">#5B21B6</Color>
+    <Color x:Key="GrayColor">#6B7280</Color>
+    <Color x:Key="DarkGrayColor">#374151</Color>
+    
+    <SolidColorBrush x:Key="PrimaryBackground" Color="{StaticResource PrimaryBlack}"/>
+    <SolidColorBrush x:Key="SecondaryBackground" Color="{StaticResource SecondaryBlack}"/>
+    <SolidColorBrush x:Key="CardBackground" Color="{StaticResource CardBlack}"/>
+    <SolidColorBrush x:Key="AccentPurple" Color="{StaticResource AccentPurpleColor}"/>
+    <SolidColorBrush x:Key="LightPurple" Color="{StaticResource LightPurpleColor}"/>
+    <SolidColorBrush x:Key="DarkPurple" Color="{StaticResource DarkPurpleColor}"/>
+    <SolidColorBrush x:Key="Gray" Color="{StaticResource GrayColor}"/>
+    <SolidColorBrush x:Key="DarkGray" Color="{StaticResource DarkGrayColor}"/>
+</ResourceDictionary>

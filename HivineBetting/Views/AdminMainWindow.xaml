@@ -1,0 +1,29 @@
+<Window x:Class="HivineBetting.Views.AdminMainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Hivine - Панель администратора"
+        Height="750" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        MinWidth="1000" MinHeight="600"
+        Background="{StaticResource PrimaryBackground}">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="{StaticResource SecondaryBackground}" Padding="20,0">
+            <Grid>
+                <TextBlock Text="HIVINE - Админ" FontSize="24" FontWeight="Bold" Foreground="{StaticResource AccentPurple}"
+                           VerticalAlignment="Center"/>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                    <Button Content="Пользователи / Баланс" Style="{StaticResource PrimaryButton}" Padding="12,8" Margin="0,0,12,0" Click="UsersTab_Click"/>
+                    <Button Content="Матчи / Ставки" Style="{StaticResource SecondaryButton}" Padding="12,8" Margin="0,0,12,0" Click="MatchesTab_Click"/>
+                    <Button Content="Выйти" Style="{StaticResource SecondaryButton}" Padding="12,8" Click="Logout_Click"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Frame x:Name="AdminFrame" Grid.Row="1" NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>
